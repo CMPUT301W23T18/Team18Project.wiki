@@ -1,1 +1,0 @@
-Rayan: Wrote a first draft of the CRC cards. Will work on updating and fixing up the CRC cards to a final draft.
