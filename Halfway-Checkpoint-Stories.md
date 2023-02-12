@@ -1,4 +1,4 @@
-# We aim to have the following user stories complete by the halfway checkpoint
+# We aim to have the following user stories completed by the halfway checkpoint
 US 01.01.01
 As a player, I want to add new QR codes to my account.
 
