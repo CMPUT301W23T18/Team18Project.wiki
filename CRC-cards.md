@@ -1,1 +1,1 @@
-https://github.com/CMPUT301W23T18/Team18Project/blob/main/part2/Capture.PNG
+![Capture](https://user-images.githubusercontent.com/62511479/218392398-406c0703-a791-48e5-80d2-3a1089069b7d.PNG)
