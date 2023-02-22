@@ -2,3 +2,4 @@
 2. Need to ask TA for feedback on Wednesday
 3. UML to be created
 4. Ask TA whether they can see project todo (and whether we lost mark on that)
+5. How many pictures of the surrounding do we store for a single QR code?
