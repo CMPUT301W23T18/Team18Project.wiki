@@ -3,3 +3,4 @@
 3. UML to be created
 4. Ask TA whether they can see project todo (and whether we lost mark on that)
 5. How many pictures of the surrounding do we store for a single QR code? That would help us decide if the image is an attribute of the user or the QR code
+6. If the QR code is allowed to move, do we create new instances of the QR code
