@@ -5,4 +5,4 @@
 - US 09.01.01: The images will be compressed before getting storing in our database.
 
 ## User Stories PDF
-[Click here to download the User Stories PDF](https://github.com/CMPUT301W23T18/Team18Project/raw/main/part2 temp work/Player%20user%20stories.pdf)
+[Click here to download the User Stories PDF](https://github.com/CMPUT301W23T18/Team18Project/raw/main/part2/Player%20user%20stories.pdf)
