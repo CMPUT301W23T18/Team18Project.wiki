@@ -5,3 +5,23 @@
 * Dominyk: Viewing sum of scores of scanned QR codes (US 01.05.01)
 * Gurman: Viewing total number of QR codes scanned (US 01.06.01)
 * David: Viewing other player's accounts (US 01.07.01)
+
+# Sprint Retrospective
+## What went well?
+* We were 
+
+## What could be improved?
+* It wasn't clear who would be doing what parts of the front end
+
+# Sprint Review
+## Work Completed
+* Model classes were created
+* Firebase was set up
+* Draft UML was created
+* Some user stories were completed
+
+## Work
+* Some user stories weren't completed due to poor coordination about how frontend components would be implemented
+
+## Current System State
+* Our system has the home screen which displays an example QR code (will be changed to a given player's QR codes later)
