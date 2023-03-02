@@ -8,7 +8,7 @@
 
 # Sprint Retrospective
 ## What went well?
-* We were 
+* We were able to get a lot of the fundamental structure of the system complete 
 
 ## What could be improved?
 * It wasn't clear who would be doing what parts of the front end
