@@ -5,3 +5,5 @@
 * Dominyk: QR code name generation (US 02.05.01)
 * Gurman: Scanning QR codes (US 02.01.01)
 * David: User profile (US 04.01.01)
+
+We also need to implement testing for these functions.
