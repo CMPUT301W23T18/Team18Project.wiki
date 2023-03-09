@@ -20,7 +20,7 @@
 * Draft UML was created
 * Some user stories were completed
 
-## Work
+## Work Not Completed
 * Some user stories weren't completed due to poor coordination about how frontend components would be implemented
 
 ## Current System State
