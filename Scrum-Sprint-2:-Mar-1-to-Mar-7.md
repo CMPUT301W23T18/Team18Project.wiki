@@ -11,7 +11,7 @@ We also need to implement testing for these functions
 # Sprint Retrospective
 ## What went well?
 * We got general functionality implemented for all of the user stories. (some aren't fully done though)
-## ## What could be improved?
+## What could be improved?
 * We underestimated how much time some of the work would take. This resulted in being a little behind schedule.
 
 # Sprint Review
