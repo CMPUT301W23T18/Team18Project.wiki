@@ -19,4 +19,4 @@
 * Adding images to firebase (part of US 02.01.01). when the user clicks on their username, their profile is displayed (US 01.07.01).
 
 ## Current System State
-* The user can connect to the firebase system and view their scanned QR codes. They can go to the stats page and view information regarding their account. They can also view all scanned QR codes. The user can Scan new codes and delete scanned codes. The username, email, phone number, and account visibility can be changed in the profile page. The user can search for users other users.
+* The user can connect to the firebase system and view their scanned QR codes. They can go to the stats page and view information regarding their account. They can also view all scanned QR codes. The user can Scan new codes and delete scanned codes. The username, email, phone number, and account visibility can be changed in the profile page. The user can search for other users.
