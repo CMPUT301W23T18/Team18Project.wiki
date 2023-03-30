@@ -1,5 +1,5 @@
 # Planned User Stories
-* Alan: <<fill in later>>
+* Alan: Work on the UML, testing, and UI diagram
 * Michael: javadocs and testing
 * Rayan: Finish US 07.01.01 and US 07.02.01
 * Dominyk: Finish US 07.01.01 and US 07.02.01 and work on US 05.02.01
